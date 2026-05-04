@@ -1,0 +1,11 @@
+customer_id,full_name,email,phone,date_of_birth,gender,address,postcode,salary,health_condition,nationality,credit_card,ip_address,purchase_amount,product_category,loyalty_points
+1001,Maria Schmidt,maria.schmidt@gmail.com,+49 30 12345678,15.03.1987,Female,"Hauptstraße 42, Berlin",10115,52000,Diabetes,German,4532-1234-5678-9012,192.168.1.101,250.00,Electronics,1500
+1002,James Wilson,j.wilson@outlook.com,+49 89 98765432,22.07.1995,Male,"Schillerweg 7, Munich",80331,38000,None,British,4111-1111-1111-1111,10.0.0.55,89.99,Books,300
+1003,Fatima Al-Hassan,fatima.hassan@yahoo.de,+49 40 11223344,08.11.1990,Female,"Gartenweg 15, Hamburg",20095,45000,Asthma,Moroccan,5500-0000-0000-0004,172.16.0.22,1200.00,Appliances,2100
+1004,Luca Bianchi,luca.bianchi@icloud.com,+49 221 55667788,30.01.1982,Male,"Mozartstraße 3, Cologne",50667,71000,None,Italian,3714-496353-98431,192.168.0.88,45.50,Food,890
+1005,Emma Johnson,emma.j@hotmail.com,+49 711 99887766,14.09.1998,Female,"Ringstraße 88, Stuttgart",70173,29000,Depression,American,6011-0009-9013-9424,10.10.10.5,320.00,Clothing,450
+1006,Mehmet Yilmaz,m.yilmaz@web.de,+49 351 44556677,03.06.1975,Male,"Bahnhofstr. 21, Dresden",01067,58000,Hypertension,Turkish,4916-3385-0608-2007,192.168.2.15,750.00,Sports,3200
+1007,Sophie Müller,sophie.mueller@gmx.de,+49 341 22334455,27.12.2001,Female,"Lindenallee 5, Leipzig",04103,24000,None,German,4532-9999-8888-7777,10.0.1.100,99.00,Beauty,180
+1008,Andrei Popescu,andrei.p@protonmail.com,+49 421 77889900,19.04.1988,Male,"Parkweg 33, Bremen",28195,43000,None,Romanian,5425-2334-3010-9903,172.31.0.45,560.00,Electronics,1100
+1009,Yuki Tanaka,yuki.tanaka@gmail.com,+49 511 33445566,07.08.1993,Female,"Fichtestraße 12, Hanover",30159,47000,Allergies,Japanese,4539-5780-5433-5507,192.168.3.77,180.00,Books,650
+1010,Carlos Mendez,c.mendez@empresa.es,+49 621 66778899,25.02.1980,Male,"Schulstraße 9, Mannheim",68159,63000,None,Spanish,4916-5831-6140-6749,10.20.30.40,890.00,Appliances,2800
